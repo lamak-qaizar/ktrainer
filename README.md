@@ -5,10 +5,10 @@ Strict Red-Green-Refactor TDD kata coach. You specify every test, implementation
 ## Install the skill (Claude Code / Codex / opencode)
 
 ```sh
-npx skills add lamak-qaizar/ktrainer
+npx skills add lamak-qaizar/ktrainer -a claude-code codex opencode
 ```
 
-Pick your agent when prompted, then run `/ktrainer` (or ask for a TDD kata) inside your kata project.
+Installs for Claude Code, Codex and opencode (edit `-a` to change). Then run `/ktrainer` (or ask for a TDD kata) inside your kata project.
 
 <details>
 <summary>No Node? Manual install</summary>
